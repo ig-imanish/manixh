@@ -65,8 +65,8 @@ manixh/
 ### Local Development
 
 ```bash
-git clone https://github.com/ig-imanish/manixh-portfolio.git
-cd manixh-portfolio/cli
+git clone https://github.com/ig-imanish/manixh.git
+cd manixh/cli
 npm link
 cd /tmp/test && manixh-portfolio --force   # test it
 npm unlink -g manixh-portfolio             # cleanup

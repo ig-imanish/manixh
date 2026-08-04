@@ -21,15 +21,15 @@
     "scaffold",
     "npx"
   ],
-  "author": "Manish Kumar <your-email@example.com>",
+  "author": "Manish Kumar",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ig-imanish/manixh-portfolio.git"
+    "url": "https://github.com/ig-imanish/manixh.git"
   },
-  "homepage": "https://github.com/ig-imanish/manixh-portfolio#readme",
+  "homepage": "https://github.com/ig-imanish/manixh#readme",
   "bugs": {
-    "url": "https://github.com/ig-imanish/manixh-portfolio/issues"
+    "url": "https://github.com/ig-imanish/manixh/issues"
   },
   "engines": {
     "node": ">=16.0.0"

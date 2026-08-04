@@ -6,8 +6,8 @@ Thanks for your interest in contributing! Here's how to get started.
 
 1. Fork and clone the repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/manixh-portfolio.git
-   cd manixh-portfolio
+   git clone https://github.com/YOUR_USERNAME/manixh.git
+   cd manixh/cli
    ```
 
 2. No install needed — zero dependencies. Just make your changes.
