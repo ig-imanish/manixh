@@ -1,0 +1,37 @@
+{
+  "name": "manixh-portfolio",
+  "version": "1.0.0",
+  "description": "Copy portfolio documentation files (AGENTS.md, ARCHITECTURE.md, COMPONENTS.md, CONTENT_SCHEMA.md, LICENSE) into your project with one command",
+  "type": "module",
+  "bin": {
+    "manixh-portfolio": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates"
+  ],
+  "keywords": [
+    "portfolio",
+    "template",
+    "docs",
+    "ai-agent",
+    "react-portfolio",
+    "portfolio-template",
+    "cli",
+    "scaffold",
+    "npx"
+  ],
+  "author": "Manish Kumar <your-email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ig-imanish/manixh-portfolio.git"
+  },
+  "homepage": "https://github.com/ig-imanish/manixh-portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/ig-imanish/manixh-portfolio/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
