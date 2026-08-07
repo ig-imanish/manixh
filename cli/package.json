@@ -1,7 +1,7 @@
 {
   "name": "manixh-portfolio",
-  "version": "1.0.1",
-  "description": "Copy portfolio documentation files (AGENTS.md, ARCHITECTURE.md, COMPONENTS.md, CONTENT_SCHEMA.md, LICENSE) into your project with one command",
+  "version": "1.0.2",
+  "description": "Copy portfolio documentation files (AGENTS.md, ARCHITECTURE.md, COMPONENTS.md, CONTENT_SCHEMA.md, DESIGN.md, LICENSE) into your project with one command",
   "type": "module",
   "bin": {
     "manixh-portfolio": "./bin/index.js"

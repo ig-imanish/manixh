@@ -19,6 +19,7 @@ Copies these files into your current directory:
 | `ARCHITECTURE.md` | Tech stack, folder structure, routing, data flow, build process |
 | `COMPONENTS.md` | All reusable components with props, variants, and usage examples |
 | `CONTENT_SCHEMA.md` | Data schemas and exactly where every piece of personal content lives |
+| `DESIGN.md` | Design system reference — colors, typography, spacing, animations |
 | `LICENSE` | MIT |
 
 ### Options
@@ -33,8 +34,17 @@ Copies these files into your current directory:
 npx manixh-portfolio                           # all files, prompts before overwrite
 npx manixh-portfolio --force                   # all files, no prompts
 npx manixh-portfolio --only=AGENTS,LICENSE     # just those two
+npx manixh-portfolio --only=DESIGN             # just one file
 npx manixh-portfolio --only=agents --force     # combine flags
 ```
+
+### Build With an AI Agent
+
+After the files are installed, paste the
+[build prompt](../../README.md#build-with-an-ai-coding-agent) (or
+[cli/prompt.txt](./prompt.txt)) into your AI coding agent — Claude, opencode,
+Codex, Cursor, Gemini, etc. — and it will build the portfolio strictly from the
+spec files.
 
 ## For Contributors
 
@@ -90,9 +100,10 @@ npm publish --access public
 
 ### Docs
 
-The five documentation files in `cli/templates/` are the source of truth.
+The six documentation files in `cli/templates/` are the source of truth.
 They describe the portfolio template: architecture, components, content
-schemas, and how an AI agent should build a new portfolio from it.
+schemas, the design system, and how an AI agent should build a new portfolio
+from it.
 
 | File | Covers |
 |---|---|
@@ -100,6 +111,7 @@ schemas, and how an AI agent should build a new portfolio from it.
 | [ARCHITECTURE.md](./templates/ARCHITECTURE.md) | Tech stack, folder structure, routing, data flow, env vars |
 | [COMPONENTS.md](./templates/COMPONENTS.md) | Every component's props, variants, and usage |
 | [CONTENT_SCHEMA.md](./templates/CONTENT_SCHEMA.md) | Data shapes, content locations, replacement checklist |
+| [DESIGN.md](./templates/DESIGN.md) | Color palette, typography, spacing, radii, shadows, motion |
 
 ## License
 
