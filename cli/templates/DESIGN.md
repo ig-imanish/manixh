@@ -440,7 +440,6 @@ This project is **dark-mode only**. There is no theme switching mechanism, no CS
 | Circum Icons | `cg` | Vercel |
 | Feather | `fi` | Copy, Check, Terminal, ExternalLink |
 | Google Material | `gr` | Java, Location |
-| IcoMoon | `io5` | LogoFirebase |
 
 ### Icon Sizing Conventions
 
