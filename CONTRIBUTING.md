@@ -10,7 +10,7 @@ By participating, you agree to abide by the [Code of Conduct](CODE_OF_CONDUCT.md
 
 ### Reporting Bugs
 
-1. Check the [issues](https://github.com/ig-imanish/manixh02-v3/issues) to avoid duplicates.
+1. Check the [issues](https://github.com/ig-imanish/manixh/issues) to avoid duplicates.
 2. Use the bug report template.
 3. Include clear reproduction steps, environment details, and screenshots if relevant.
 
@@ -38,8 +38,8 @@ By participating, you agree to abide by the [Code of Conduct](CODE_OF_CONDUCT.md
 The project uses pnpm and Node.js 20 or newer (see the CI workflow). `package-lock.json` is not used by CI; use `pnpm-lock.yaml` and `pnpm install --frozen-lockfile` for reproducible installs.
 
 ```bash
-git clone https://github.com/ig-imanish/manixh02-v3.git
-cd manixh02-v3
+git clone https://github.com/ig-imanish/manixh.git
+cd manixh
 pnpm install
 pnpm dev
 ```
@@ -70,4 +70,4 @@ Use conventional commits:
 
 ## Questions?
 
-Open a [discussion](https://github.com/ig-imanish/manixh02-v3/discussions) or reach out via [work.manishh02@gmail.com](mailto:work.manishh02@gmail.com).
+Open a [discussion](https://github.com/ig-imanish/manixh/discussions) or reach out via [work.manishh02@gmail.com](mailto:work.manishh02@gmail.com).

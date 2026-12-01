@@ -6,7 +6,7 @@
   </p>
   <p>
     <a href="https://manishx.in/">Live Demo</a> ·
-    <a href="https://github.com/ig-imanish/manixh02-v3">GitHub</a>
+    <a href="https://github.com/ig-imanish/manixh">GitHub</a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" alt="React 19" />
@@ -58,8 +58,8 @@ A modern, dark-themed portfolio showcasing projects, skills, work experience, an
 ### Installation
 
 ```bash
-git clone https://github.com/ig-imanish/manixh02-v3.git
-cd manixh02-v3
+git clone https://github.com/ig-imanish/manixh.git
+cd manixh
 pnpm install
 ```
 

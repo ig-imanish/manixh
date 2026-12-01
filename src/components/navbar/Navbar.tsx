@@ -39,7 +39,7 @@ export default function Navbar() {
 
         <Tooltip text="Give A Star Please" position="bottom">
           <a
-            href="https://github.com/ig-imanish/manixh02-v3"
+            href="https://github.com/ig-imanish/manixh"
             target="_blank"
             rel="noopener noreferrer"
             className="navbar-star"
