@@ -30,7 +30,7 @@ importers:
         specifier: ^4.5.10
         version: 4.5.11(react@19.2.7)
       react-icons:
-        specifier: ^5.5.0
+        specifier: ^5.7.0
         version: 5.7.0(react@19.2.7)
       react-router-dom:
         specifier: ^7.8.2
