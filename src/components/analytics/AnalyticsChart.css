@@ -1,0 +1,16 @@
+.analytics-chart {
+  width: 100%;
+  height: 240px;
+}
+
+@media (max-width: 700px) {
+  .analytics-chart {
+    height: 220px;
+  }
+}
+
+@media (max-width: 400px) {
+  .analytics-chart {
+    height: 200px;
+  }
+}

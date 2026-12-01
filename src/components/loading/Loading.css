@@ -1,0 +1,64 @@
+/* From Uiverse.io by Vosoone */
+.loading-main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: #0a0a0a;
+  z-index: 9999;
+}
+
+.loading-loader {
+  width: 90%;
+  max-width: 800px;
+}
+
+.loading-trace-bg {
+  stroke: #333;
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.loading-trace-flow {
+  stroke-width: 1.8;
+  fill: none;
+  stroke-dasharray: 40 400;
+  stroke-dashoffset: 438;
+  filter: drop-shadow(0 0 6px currentColor);
+  animation: loading-flow 3s cubic-bezier(0.5, 0, 0.9, 1) infinite;
+}
+
+.loading-yellow {
+  stroke: #ffea00;
+  color: #ffea00;
+}
+
+.loading-blue {
+  stroke: #00ccff;
+  color: #00ccff;
+}
+
+.loading-green {
+  stroke: #00ff15;
+  color: #00ff15;
+}
+
+.loading-purple {
+  stroke: #9900ff;
+  color: #9900ff;
+}
+
+.loading-red {
+  stroke: #ff3300;
+  color: #ff3300;
+}
+
+@keyframes loading-flow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}

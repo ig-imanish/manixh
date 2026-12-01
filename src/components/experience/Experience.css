@@ -1,0 +1,525 @@
+.experience-section {
+  max-width: 700px;
+  margin: 0 auto;
+  width: 100%;
+  font-family: 'Figtree', sans-serif !important;
+  padding-left: 18px;
+  padding-right: 18px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.exp-timeline-container {
+  position: relative;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  padding: 12px 0;
+  border: 1.5px dashed #444;
+}
+
+.exp-timeline-container:hover {
+  border-color: #888;
+}
+
+.exp-timeline-line {
+  position: absolute;
+  left: 28px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: repeating-linear-gradient(
+    to bottom,
+    #555 0px,
+    #555 6px,
+    transparent 6px,
+    transparent 10px
+  );
+}
+
+.exp-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  padding: 6px 0;
+}
+
+.exp-timeline-dot {
+  position: absolute;
+  left: 29px;
+  top: 28px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #02ff67ff;
+  border: 2px solid #0d0d0d;
+  z-index: 2;
+  flex-shrink: 0;
+  box-shadow: 0 0 6px rgba(2, 255, 103, 0.5);
+  transform: translateX(-50%);
+}
+
+.exp-timeline-dot.past {
+  background: #ff3333;
+  box-shadow: 0 0 6px rgba(255, 51, 51, 0.5);
+}
+
+.exp-timeline-dot.future {
+  background: #ffaa00;
+  box-shadow: 0 0 6px rgba(255, 170, 0, 0.5);
+}
+
+.exp-card {
+  flex: 1;
+  margin-left: 36px;
+  padding-bottom: 4px;
+  color: #fff;
+  position: relative;
+  background: transparent;
+}
+
+.exp-card:hover {
+  border: none;
+}
+
+.exp-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  width: 100%;
+  gap: 8px;
+  margin: 0 10px;
+  margin-top: 8px;
+}
+
+.exp-header-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding-right: 12px;
+}
+
+.exp-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+
+.exp-company-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: -6px;
+  min-width: 0;
+}
+
+.exp-company-link {
+  color: #fff;
+  opacity: 0.7;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.exp-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  background: #091d11;
+  font-weight: 400;
+  font-size: 0.65em;
+  border-radius: 4px;
+  padding: 1px 6px;
+  height: 18px;
+  color: #b3b3b3;
+  white-space: nowrap;
+}
+
+.exp-status-badge.past {
+  background: #1d0909;
+}
+
+.exp-status-badge.future {
+  background: #1d1509;
+}
+
+.exp-status-dot {
+  color: #02ff67ff;
+  font-weight: 400;
+  font-size: 0.8em;
+  border-radius: 50%;
+  animation: pulse-dot 1.2s infinite;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.exp-status-dot.past {
+  color: #ff3333;
+}
+
+.exp-status-dot.future {
+  color: #ffaa00;
+}
+
+@keyframes pulse-dot {
+  50% {
+    transform: scale(1.4);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.exp-role-text {
+  font-size: 0.82rem;
+  margin-top: 1px;
+  color: #b3b3b3;
+}
+
+.exp-logo {
+  width: 40px;
+  height: 40px;
+  background: #151515;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-right: 0;
+  overflow: hidden;
+  border-radius: 7px;
+  flex-shrink: 0;
+}
+
+.exp-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+  display: block;
+}
+
+.exp-logo-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.exp-role {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #4ade80;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.exp-meta {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.68rem;
+  color: #b3b3b3;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.exp-company-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 22px;
+  flex-wrap: wrap;
+}
+
+.exp-company-name {
+  font-weight: 600;
+  font-size: 0.88rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.exp-company-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.exp-expand-btn {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-left: auto;
+  transition: color 0.2s;
+}
+
+.exp-expand-btn:hover {
+  color: #aaa;
+}
+
+.exp-expand-icon {
+  font-size: 0.9rem;
+  transition: transform 0.25s ease;
+}
+
+.exp-expand-icon.open {
+  transform: rotate(180deg);
+}
+
+.exp-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+  margin: 0 10px;
+}
+
+.exp-details.expanded {
+  grid-template-rows: 1fr;
+}
+
+.exp-bullets {
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  padding-left: 16px;
+  list-style: disc;
+  color: #999;
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+
+.exp-details:not(.expanded) .exp-bullets {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.exp-details.expanded .exp-bullets {
+  padding-top: 6px;
+  padding-bottom: 4px;
+}
+
+@media (max-width: 700px) {
+  .experience-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .exp-timeline-container {
+    padding: 10px 0;
+  }
+  .exp-timeline-line {
+    left: 22px;
+  }
+  .exp-timeline-dot {
+    left: 23px;
+    width: 10px;
+    height: 10px;
+    top: 26px;
+  }
+  .exp-card {
+    margin-left: 28px;
+  }
+  .exp-header {
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 8px;
+    margin-top: 6px;
+  }
+  .exp-header-left {
+    flex-wrap: wrap;
+  }
+  .exp-company-row {
+    min-height: 0;
+    gap: 4px;
+  }
+  .exp-status-badge {
+    display: flex;
+    align-items: center;
+  }
+  .exp-status-dot {
+    line-height: 1;
+    vertical-align: middle;
+  }
+  .exp-logo {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+  }
+  .exp-company-name {
+    font-size: 0.82rem;
+  }
+  .exp-role-text {
+    font-size: 0.76rem;
+  }
+  .exp-role {
+    font-size: 0.7rem !important;
+  }
+  .exp-meta {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .experience-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .exp-timeline-container {
+    padding: 8px 0;
+  }
+  .exp-timeline-line {
+    left: 18px;
+  }
+  .exp-timeline-dot {
+    left: 19px;
+    width: 9px;
+    height: 9px;
+    top: 25px;
+  }
+  .exp-card {
+    margin-left: 22px;
+  }
+  .exp-logo {
+    width: 30px;
+    height: 30px;
+  }
+  .exp-company-name {
+    font-size: 0.78rem;
+  }
+  .exp-status-badge {
+    display: flex;
+    align-items: center;
+  }
+  .exp-status-dot {
+    line-height: 1;
+    vertical-align: middle;
+  }
+  .exp-role {
+    font-size: 0.65rem !important;
+  }
+  .exp-role-text {
+    font-size: 0.72rem;
+  }
+  .exp-meta {
+    font-size: 0.65rem;
+  }
+  .exp-company-icons span {
+    font-size: 0.6em !important;
+  }
+  .exp-bullets {
+    font-size: 0.72rem;
+    padding-left: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .experience-section {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .exp-status-badge {
+    display: flex;
+    align-items: center;
+  }
+  .exp-status-dot {
+    line-height: 1;
+    vertical-align: middle;
+  }
+  .exp-timeline-container {
+    padding: 6px 0;
+  }
+  .exp-timeline-line {
+    left: 16px;
+  }
+  .exp-timeline-dot {
+    left: 17px;
+    width: 8px;
+    height: 8px;
+    top: 22px;
+  }
+  .exp-card {
+    margin-left: 20px;
+  }
+  .exp-logo {
+    width: 28px;
+    height: 28px;
+  }
+  .exp-company-name {
+    font-size: 0.74rem;
+  }
+  .exp-role {
+    font-size: 0.6rem !important;
+  }
+  .exp-role-text {
+    font-size: 0.7rem;
+  }
+  .exp-meta {
+    font-size: 0.6rem;
+  }
+  .exp-company-icons span {
+    font-size: 0.55em !important;
+  }
+}
+
+@media (max-width: 354px) {
+  .experience-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .exp-status-badge {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    padding: 1px 4px 1px 2px;
+  }
+  .exp-status-dot {
+    line-height: 1;
+    vertical-align: middle;
+  }
+  .exp-timeline-container {
+    padding: 4px 0;
+  }
+  .exp-timeline-line {
+    left: 14px;
+  }
+  .exp-timeline-dot {
+    left: 15px;
+    width: 7px;
+    height: 7px;
+    top: 19px;
+  }
+  .exp-card {
+    margin-left: 18px;
+  }
+  .exp-logo {
+    width: 24px;
+    height: 24px;
+  }
+  .exp-company-name {
+    font-size: 0.7rem;
+  }
+  .exp-role {
+    font-size: 0.55rem !important;
+  }
+  .exp-role-text {
+    font-size: 0.66rem;
+  }
+  .exp-meta {
+    font-size: 0.55rem;
+  }
+  .exp-company-icons span {
+    font-size: 0.5em !important;
+    padding: 1px 4px 1px 2px !important;
+  }
+}

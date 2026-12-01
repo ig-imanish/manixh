@@ -1,0 +1,167 @@
+.skill-section {
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 18px;
+  padding-right: 18px;
+  width: 100%;
+}
+
+.marquee-container {
+  width: inherit;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  padding: 8px 0;
+  padding-top: 16px;
+  cursor: grab;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Hide scrollbar for WebKit browsers */
+.marquee-container::-webkit-scrollbar {
+  display: none;
+}
+
+.marquee-container:active {
+  cursor: grabbing;
+}
+
+.marquee {
+  display: flex;
+  gap: 1.5rem;
+  animation: marquee 60s linear infinite;
+  width: max-content;
+  transition: animation-play-state 0.3s ease;
+  will-change: transform;
+}
+
+.marquee.reverse {
+  animation: marquee-reverse 60s linear infinite;
+}
+
+/* Pause animation when user is scrolling or hovering */
+.marquee-container:hover .marquee {
+  animation-play-state: paused;
+}
+
+.marquee-container:active .marquee {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-33.333%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.skill-pill {
+  display: flex;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 14px;
+  color: #fff;
+  margin: 0 4px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.skill-icon {
+  font-size: 1.3em;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.skill-name {
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 700px) {
+  .skill-section {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .marquee-container {
+    padding: 4px 0;
+  }
+  .marquee {
+    gap: 0.7rem;
+  }
+  .skill-pill {
+    font-size: 12px;
+    padding: 3px 8px;
+    margin: 0 2px;
+  }
+  .skill-icon {
+    font-size: 1em;
+    margin-right: 5px;
+  }
+}
+
+@media (max-width: 400px) {
+  .skill-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .marquee {
+    gap: 0.5rem;
+  }
+  .skill-pill {
+    font-size: 11px;
+    padding: 2px 6px;
+    margin: 0 1px;
+  }
+  .skill-icon {
+    font-size: 0.9em;
+    margin-right: 4px;
+  }
+}
+
+@media (max-width: 360px) {
+  .skill-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .skill-pill {
+    font-size: 10px;
+    padding: 2px 5px;
+  }
+  .skill-icon {
+    font-size: 0.8em;
+    margin-right: 3px;
+  }
+}
+
+/* Ultra small screens - 354px and below */
+@media (max-width: 354px) {
+  .skill-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .marquee {
+    gap: 0.3rem;
+  }
+  .skill-pill {
+    font-size: 9px;
+    padding: 1px 4px;
+    margin: 0 1px;
+  }
+  .skill-icon {
+    font-size: 0.7em;
+    margin-right: 2px;
+  }
+}

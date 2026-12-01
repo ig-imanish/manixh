@@ -1,0 +1,106 @@
+.calendar-container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px 18px;
+  background: transparent;
+  border: 1.5px dashed #444;
+  font-family: 'Figtree', sans-serif;
+  overflow-x: auto;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.calendar-container:hover {
+  border: 1.5px dashed #888888;
+}
+
+.calendar-container ::-webkit-scrollbar {
+  display: none;
+}
+
+.calendar-container * {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* GitHub calendar wrapper styling */
+.calendar-container .react-activity-calendar,
+.calendar-container .github-calendar {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.calendar-container .react-activity-calendar::-webkit-scrollbar,
+.calendar-container .github-calendar::-webkit-scrollbar {
+  display: none;
+}
+
+.calendar-container .github-calendar svg {
+  color: white !important;
+}
+
+.calendar-container .github-calendar .color-calendar-graph-day-L1-bg {
+  fill: #0e4429 !important;
+}
+
+.calendar-container .github-calendar .color-calendar-graph-day-L2-bg {
+  fill: #006d32 !important;
+}
+
+.calendar-container .github-calendar .color-calendar-graph-day-L3-bg {
+  fill: #26a641 !important;
+}
+
+.calendar-container .github-calendar .color-calendar-graph-day-L4-bg {
+  fill: #39d353 !important;
+}
+
+@media (max-width: 700px) {
+  .calendar-container {
+    padding: 16px 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .calendar-container {
+    margin: 12px auto;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .calendar-container {
+    margin: 10px auto;
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 354px) {
+  .calendar-container {
+    margin: 8px 0px;
+    padding: 8px 20px;
+  }
+}
+
+.react-github-calendar__error {
+  color: white !important;
+  text-align: center;
+  padding: 20px;
+}
+
+rect[data-date] {
+  transition:
+    fill 0.2s ease,
+    stroke 0.2s ease;
+}
+
+rect[data-date]:hover {
+  stroke-width: 2px;
+  cursor: pointer;
+}
+
+.contribution-block:hover rect {
+  stroke-width: 2px;
+}

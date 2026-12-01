@@ -1,0 +1,137 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 14px 0;
+  font-family: 'Figtree', sans-serif;
+  box-sizing: border-box;
+  background: rgba(11, 13, 14, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 18px;
+  box-sizing: border-box;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-link {
+  position: relative;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #b3b3b3;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover {
+  color: #fff;
+}
+
+.navbar-link:hover::after {
+  width: 100%;
+}
+
+.navbar-link-active {
+  color: #fff;
+}
+
+.navbar-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-family: 'Figtree', sans-serif;
+  color: #b3b3b3;
+  background: #1a1b1c;
+  border: none;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.navbar-star:hover {
+  color: #fff;
+  background: #2a2b2c;
+}
+
+.navbar-star svg {
+  color: #f59e0b;
+}
+
+.navbar-star-icon {
+  width: 1em;
+  height: 1em;
+  object-fit: contain;
+  vertical-align: -0.125em;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .navbar-inner {
+    padding: 0 25px;
+  }
+
+  .navbar-links {
+    gap: 4px;
+  }
+
+  .navbar-link {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+
+  .navbar-star {
+    gap: 0;
+    padding: 6px 10px;
+  }
+
+  .navbar-star span {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar-links {
+    gap: 2px;
+  }
+
+  .navbar-link {
+    padding: 6px 6px;
+    font-size: 0.75rem;
+  }
+
+  .navbar-star {
+    padding: 6px 8px;
+  }
+}
+
+@media (max-width: 340px) {
+  .navbar-link {
+    padding: 5px 4px;
+    font-size: 0.72rem;
+  }
+
+  .navbar-star {
+    padding: 5px 7px;
+  }
+}

@@ -1,0 +1,16 @@
+# +--^----------,--------,-----,--------^-,
+# | |||||||||   `--------'     |          O
+# `+---------------------------^----------|
+#   `\_,---------,---------,--------------'
+#     / XXXXXX /'|       /'
+#    / XXXXXX /  `\    /'
+#   / XXXXXX /`-------'
+#  / XXXXXX /                Hey Robot,
+# / XXXXXX /                 Be Nice...
+#(________(                  It's a humble request <3
+# `------'
+
+
+User-agent: *
+Allow: /
+Sitemap: https://manishx.in/sitemap.xml

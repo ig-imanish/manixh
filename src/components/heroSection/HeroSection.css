@@ -1,0 +1,642 @@
+/* --- Banner & Avatar --- */
+.hero-section-banner-outer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: 30px;
+  margin-bottom: 0;
+}
+
+.hero-section-profile {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 700px;
+  min-height: 180px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.hero-section-avatar-wrapper {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 128px;
+  margin-right: 24px;
+  margin-bottom: 0;
+}
+
+.hero-section-avatar {
+  position: relative;
+  z-index: 2;
+  width: 132px;
+  height: 132px;
+  /* border-radius: 50%; */
+  border: 4px solid #0a0a0b;
+  /* background: #18181b; */
+  box-shadow: 0 4px 32px 0 #0004;
+}
+
+.hero-section-avatar .decoration {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  z-index: 3;
+  width: 110%;
+  height: 110%;
+  /* width: 120px;
+  height: 120px; */
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-section-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Profile Info --- */
+.hero-section-profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 0;
+  padding: 0 16px;
+}
+
+.hero-section-profile-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  gap: 6px;
+}
+
+.hero-section-profile-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.hero-section-profile-name {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  gap: 8px;
+  font-family: 'Figtree', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hero-section-profile-username {
+  display: flex;
+  align-items: center;
+  margin-top: 0;
+  margin-bottom: 0;
+  gap: 6px;
+  font-family: 'JetBrains Mono', 'JetBrains Mono Fallback', sans-serif;
+  font-size: 0.85rem;
+  color: #b4b4b4;
+}
+
+.hero-section-profile-username a {
+  text-decoration: none;
+  color: #b4b4b4;
+}
+
+.hero-section-profile-username a:hover {
+  text-decoration: underline;
+}
+
+.hero-section-profile-dot {
+  margin: 0 8px;
+  font-size: 1em;
+  color: #444;
+}
+
+.hero-section-profile-status-row {
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  gap: 8px;
+  font-size: 0.85em;
+}
+
+.hero-section-profile-meta-row {
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+  font-family: 'JetBrains Mono', 'JetBrains Mono Fallback', sans-serif;
+  font-size: 0.8rem;
+  color: #b4b4b4;
+}
+
+.hero-section-profile-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* --- Heart Animation --- */
+.heart {
+  cursor: pointer;
+  transition:
+    color 0.3s,
+    transform 0.3s;
+  animation: heart-beat 2s infinite;
+}
+
+.heart:hover {
+  color: rgb(190, 29, 29);
+  transform: scale(1.2) rotate(-10deg);
+  filter: drop-shadow(0 0 8px #e63946aa);
+}
+
+@keyframes heart-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  10% {
+    transform: scale(1.15);
+  }
+  20% {
+    transform: scale(0.95);
+  }
+  30% {
+    transform: scale(1.1);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+/* --- Contact Buttons --- */
+.contact-me {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 4px 8px;
+  gap: 2px;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Figtree', sans-serif;
+  font-size: 12px !important;
+  font-weight: 500;
+  line-height: 16px;
+  color: #fff;
+  background: #1a1b1c;
+  box-shadow:
+    0px 32px 64px -16px #0006,
+    0px 16px 32px -8px #0006,
+    0px 8px 16px -4px #0004,
+    0px 4px 8px -2px #0004,
+    0px -8px 16px -1px #0003,
+    0px 2px 4px -1px #0004,
+    0px 0px 0px 1px #000,
+    inset 0px 0px 0px 1px #ffffff14,
+    inset 0px 1px 0px #ffffff33;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.contact-btn:hover {
+  background: #1a1b1cc7;
+}
+
+.contact-btn svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+}
+
+/* --- Container & About --- */
+.container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding-left: 18px;
+  padding-right: 18px;
+}
+
+.hero-section .about-me {
+  /* margin-top: 30px; */
+  padding: 0;
+  color: hsl(240 0% 55%);
+}
+
+.hero-divider {
+  width: 100%;
+  height: 1px;
+  margin: 24px 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    #444 50%,
+    transparent 100%
+  );
+}
+
+/* --- Community Links (Twitter / Discord) --- */
+.community-links {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.twitter-card {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 8px 12px;
+  gap: 10px;
+  border: 1.5px dashed #444;
+  background: transparent;
+  text-decoration: none;
+  transition: border-color 0.3s ease;
+}
+
+.twitter-card:hover {
+  border-color: #888888;
+}
+
+.twitter-card-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #1a1b1c;
+}
+
+.twitter-icon {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.twitter-card-middle {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 1px;
+}
+
+.twitter-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.twitter-handle {
+  font-family: 'JetBrains Mono', 'JetBrains Mono Fallback', sans-serif;
+  font-size: 0.7rem;
+  color: #71767b;
+}
+
+.twitter-card-right {
+  flex-shrink: 0;
+}
+
+.twitter-follow-btn {
+  display: inline-block;
+  padding: 5px 14px;
+  border: 1.5px dashed #444;
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: #1a1b1c;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.twitter-follow-btn:hover {
+  border-color: #888888;
+}
+
+.discord-invite {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding: 10px 14px;
+  gap: 12px;
+  border: 1.5px dashed #444;
+  background: transparent;
+  text-decoration: none;
+  transition: border-color 0.3s ease;
+}
+
+.discord-invite:hover {
+  border-color: #888888;
+}
+
+.discord-invite-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.discord-server-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discord-invite-middle {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 2px;
+}
+
+.discord-server-name {
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.discord-server-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'JetBrains Mono', 'JetBrains Mono Fallback', sans-serif;
+  font-size: 0.75rem;
+  color: #b3b3b3;
+}
+
+.discord-online-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #23a559;
+}
+
+.discord-invite-right {
+  flex-shrink: 0;
+}
+
+.discord-join-btn {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 3px;
+  font-family: 'Figtree', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #5865f2;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.discord-join-btn:hover {
+  background: #4752c4;
+}
+
+/* --- About Content --- */
+.hero-section .about-me .contact-me {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.about-me-content {
+  padding-left: 0;
+  padding-right: 0;
+  font-family: 'Figtree', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.about-me-content p {
+  margin-bottom: 16px;
+}
+
+.about-bio {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-bio-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 4px 0;
+  line-height: 1.7;
+}
+
+.about-bio-marker {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #888;
+  margin-top: 6px;
+}
+
+.bio-highlight {
+  color: rgb(255 255 255 / 1);
+  font-weight: 600;
+}
+
+.hero-section .about-me span {
+  font-family: 'Figtree', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* --- QR Toggle --- */
+.qr-toggle-btn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #444;
+  border-radius: 50px;
+  font-size: 16px;
+  color: #fff;
+  background: #1a1b1c;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.qr-toggle-btn:hover {
+  background: #2a2b2c;
+  border-color: #888;
+}
+
+/* --- Responsive --- */
+@media (max-width: 700px) {
+  .hero-section-profile {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 0;
+  }
+  .hero-section-avatar-wrapper {
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    width: 132px;
+    height: 132px;
+    margin-right: 16px;
+    margin-bottom: 0;
+  }
+  .hero-section-avatar {
+    width: 132px;
+    height: 132px;
+  }
+  .hero-section-profile-info {
+    align-items: flex-start;
+    justify-content: flex-start;
+    max-width: 100%;
+    margin-top: -12px;
+    padding: 0 8px;
+  }
+  .hero-section-profile-main {
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .hero-section-profile-name-row,
+  .hero-section-profile-main {
+    justify-content: flex-start;
+  }
+  .hero-section-profile-name {
+    font-size: 1rem;
+  }
+  .hero-section-profile-name .heart svg {
+    width: 14px;
+    height: 14px;
+  }
+  .hero-section-profile-username {
+    font-size: 0.8rem;
+  }
+  .hero-section-profile-meta-row {
+    font-size: 0.75rem;
+  }
+  .hero-section .about-me {
+    margin-top: 24px;
+  }
+  .container {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .community-links {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero-section-avatar-wrapper,
+  .hero-section-avatar {
+    width: 120px;
+    height: 120px;
+    margin-top: 8px;
+  }
+  .hero-section-profile-info {
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 402px) {
+  .hero-section-avatar-wrapper,
+  .hero-section-avatar {
+    width: 102px;
+    height: 102px;
+  }
+  .hero-section-profile-info {
+    margin-top: 8px;
+  }
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .about-me-content {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 354px) {
+  .hero-section-avatar-wrapper,
+  .hero-section-avatar {
+    width: 90px;
+    height: 90px;
+  }
+  .hero-section-profile-info {
+    margin-top: 18px;
+  }
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .about-me-content {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .contact-btn {
+    font-size: 9px !important;
+    padding: 2px 4px;
+    min-height: 20px;
+  }
+}
