@@ -1,9 +1,7 @@
-import { useTrackEvent } from 'betterumami-react';
 import { socialLinks } from '../../data/socialLinks';
 import './ContactMe.css';
 
 export default function ContactMe() {
-  const track = useTrackEvent();
 
   return (
     <section className="contact-me-section">
@@ -20,12 +18,6 @@ export default function ContactMe() {
               target="_blank"
               rel="noopener noreferrer"
               className="contact-link-btn"
-              onClick={() =>
-                track('social-click', {
-                  platform: link.name.toLowerCase(),
-                  source: 'contact-me',
-                })
-              }
             >
               <span className="contact-link-icon">{link.icon}</span>
               {link.name}

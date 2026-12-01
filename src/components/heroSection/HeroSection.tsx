@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { useTrackEvent } from 'betterumami-react';
 import { BsFillArrowThroughHeartFill } from 'react-icons/bs';
 import { FaXTwitter } from 'react-icons/fa6';
 import { GrLocation } from 'react-icons/gr';
@@ -66,7 +65,6 @@ const LiveClock = React.memo(function LiveClock() {
 });
 
 export default function HeroSection() {
-  const track = useTrackEvent();
   const [currentDecoration, setCurrentDecoration] = useState(
     getDecorationFilename(),
   );
@@ -87,7 +85,6 @@ export default function HeroSection() {
   const handleQrToggle = () => {
     setShowQR((prev) => {
       const next = !prev;
-      track('avatar-qr-toggle', { state: next ? 'qr' : 'avatar' });
       return next;
     });
   };
@@ -163,7 +160,6 @@ export default function HeroSection() {
               <span
                 className="availability-text"
                 onClick={() => {
-                  track('ossium-link-click', { source: 'hero-status' });
                   window.open('https://ossium.in/?ref=manishx.in', '_blank');
                 }}
                 style={{
@@ -242,7 +238,6 @@ export default function HeroSection() {
               target="_blank"
               rel="noopener noreferrer"
               className="twitter-card"
-              onClick={() => track('social-click', { platform: 'twitter' })}
             >
               <div className="twitter-card-left">
                 <FaXTwitter className="twitter-icon" />
@@ -263,7 +258,6 @@ export default function HeroSection() {
               target="_blank"
               rel="noopener noreferrer"
               className="discord-invite"
-              onClick={() => track('social-click', { platform: 'discord' })}
             >
               <div className="discord-invite-left">
                 <img
@@ -292,7 +286,6 @@ export default function HeroSection() {
               <a
                 className="contact-btn"
                 href={`mailto:${siteConfig.email}`}
-                onClick={() => track('social-click', { platform: 'email' })}
               >
                 <svg
                   height="1em"
@@ -329,11 +322,6 @@ export default function HeroSection() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="contact-link-btn"
-                    onClick={() =>
-                      track('social-click', {
-                        platform: link.name.toLowerCase(),
-                      })
-                    }
                   >
                     <span className="contact-link-icon">{link.icon}</span>
                   </a>

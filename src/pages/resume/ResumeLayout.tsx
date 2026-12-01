@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { useTrackEvent } from 'betterumami-react';
 import { HiArrowLeft, HiDownload } from 'react-icons/hi';
 import { Link } from 'react-router-dom';
 import Footer from '../../components/footer/Footer';
@@ -81,7 +80,6 @@ function ResumeViewer() {
 }
 
 export default function ResumeLayout() {
-  const track = useTrackEvent();
   const [isMobile, setIsMobile] = useState(
     () =>
       typeof window !== 'undefined' && window.matchMedia(MOBILE_QUERY).matches,
@@ -89,8 +87,7 @@ export default function ResumeLayout() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    track('resume-view');
-  }, [track]);
+  }, []);
 
   useEffect(() => {
     const mq = window.matchMedia(MOBILE_QUERY);
@@ -113,7 +110,6 @@ export default function ResumeLayout() {
             download
             className="resume-download-btn"
             aria-label="Download resume PDF"
-            onClick={() => track('resume-download', { source: 'desktop' })}
           >
             <HiDownload className="resume-download-icon" />
             <span>Download PDF</span>
@@ -131,7 +127,6 @@ export default function ResumeLayout() {
               target="_blank"
               rel="noopener noreferrer"
               className="resume-mobile-btn"
-              onClick={() => track('resume-download', { source: 'mobile' })}
             >
               View / Download PDF
             </a>

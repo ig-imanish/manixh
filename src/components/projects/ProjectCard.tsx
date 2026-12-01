@@ -1,5 +1,4 @@
 import type { IconType } from 'react-icons';
-import { useTrackEvent } from 'betterumami-react';
 import { FaGithub, FaInfoCircle } from 'react-icons/fa';
 import { HiExternalLink } from 'react-icons/hi';
 import { LuConstruction } from 'react-icons/lu';
@@ -35,7 +34,6 @@ export default function ProjectCard({
   sponsor,
   stats,
 }: ProjectCardProps) {
-  const track = useTrackEvent();
 
   return (
     <div className="project-card">
@@ -94,9 +92,6 @@ export default function ProjectCard({
                 href={live}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() =>
-                  track('project-live-click', { project: name })
-                }
               >
                 <HiExternalLink />
                 Live
@@ -107,9 +102,6 @@ export default function ProjectCard({
               href={github}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() =>
-                track('project-github-click', { project: name })
-              }
             >
               <FaGithub />
               GitHub

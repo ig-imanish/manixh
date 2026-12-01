@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/react';
 import React, { Suspense } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ClickSpark from './components/ClickSpark';
@@ -50,7 +49,6 @@ function App() {
             <Route path="*" element={<PageNotFound />} />
           </Routes>
         </Suspense>
-        <Analytics />
       </ClickSpark>
     </BrowserRouter>
   );

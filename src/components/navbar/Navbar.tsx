@@ -1,11 +1,9 @@
 import { NavLink } from 'react-router-dom';
-import { useTrackEvent } from 'betterumami-react';
 import Tooltip from '../tooltip/Tooltip';
 
 import './Navbar.css';
 
 export default function Navbar() {
-  const track = useTrackEvent();
 
   return (
     <header className="navbar">
@@ -22,12 +20,6 @@ export default function Navbar() {
               key={item.to}
               to={item.to}
               end={item.end}
-              onClick={() =>
-                track('nav-link-click', {
-                  destination: item.to,
-                  label: item.label,
-                })
-              }
               className={({ isActive }) =>
                 isActive ? 'navbar-link navbar-link-active' : 'navbar-link'
               }
@@ -44,9 +36,6 @@ export default function Navbar() {
             rel="noopener noreferrer"
             className="navbar-star"
             aria-label="Star this portfolio on GitHub"
-            onClick={() =>
-              track('github-star-click', { source: 'navbar' })
-            }
           >
             <img src="/images/star.png" alt="" className="navbar-star-icon" />
             <span>Open-source</span>
