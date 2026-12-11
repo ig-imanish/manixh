@@ -1,4 +1,5 @@
 import React, { Suspense } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ClickSpark from './components/ClickSpark';
 import Loading from './components/loading/Loading';
@@ -22,6 +23,7 @@ const PageNotFound = React.lazy(() => import('./pages/notFound/PageNotFound'));
 function App() {
   return (
     <BrowserRouter>
+      <Analytics />
       <Navbar />
       <ClickSpark
         sparkColor="#ffffffff"
