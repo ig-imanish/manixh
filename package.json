@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",
-    "date-fns": "4.1.0",
+    "date-fns": "4.4.0",
     "echarts": "^6.1.0",
     "qrcode.react": "^4.2.0",
     "react": "^19.1.1",
